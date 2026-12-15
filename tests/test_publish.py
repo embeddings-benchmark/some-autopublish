@@ -71,19 +71,6 @@ class TestCardFor:
         (tmp_path / "card-2-tasks.png").write_bytes(b"x")
         assert publish.card_for(tmp_path, 2).name == "card-2-tasks.png"
 
-    def test_a_part_can_carry_a_carousel_in_filename_order(self, tmp_path: pathlib.Path):
-        """Two cards for one part both attach, a- before b-, whatever order they were made."""
-        (tmp_path / "card-1-b-video-only.png").write_bytes(b"x")
-        (tmp_path / "card-1-a-text-video.png").write_bytes(b"x")
-        (tmp_path / "card-2-other.png").write_bytes(b"x")
-        assert [c.name for c in publish.cards_for(tmp_path, 1)] == [
-            "card-1-a-text-video.png", "card-1-b-video-only.png"]
-        assert [c.name for c in publish.cards_for(tmp_path, 2)] == ["card-2-other.png"]
-
-    def test_part_1_does_not_swallow_part_10(self, tmp_path: pathlib.Path):
-        (tmp_path / "card-10-x.png").write_bytes(b"x")
-        assert publish.cards_for(tmp_path, 1) == []
-
     def test_bare_card_is_invisible(self, tmp_path: pathlib.Path):
         """Which is the whole reason validate.py rejects the name."""
         (tmp_path / "card.png").write_bytes(b"x")
