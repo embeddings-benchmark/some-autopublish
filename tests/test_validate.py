@@ -129,6 +129,28 @@ def test_card_number_beyond_part_count_is_rejected(post):
     assert any("numbered 2 but this post has 1 part" in e for e in r.errors)
 
 
+def test_a_two_image_carousel_on_one_part_is_accepted(post):
+    r = rep()
+    p = post("3-review", card_name="card-1-a-first", extra_files={
+        "card-1-a-first.html": '<script type="text/plain" id="alt-text">a</script>',
+        "card-1-b-second.html": '<script type="text/plain" id="alt-text">b</script>',
+    })
+    (p.parent / "card-1-b-second.png").write_bytes(b"x")
+    validate.check_post(p, "3-review", r)
+    assert not r.errors, r.errors
+
+
+def test_more_than_four_images_on_one_part_is_rejected(post):
+    r = rep()
+    files = {f"card-1-{c}-x.html": '<script type="text/plain" id="alt-text">a</script>'
+             for c in "abcde"}
+    p = post("3-review", card_name="card-1-a-x", extra_files=files)
+    for c in "abcde":
+        (p.parent / f"card-1-{c}-x.png").write_bytes(b"x")
+    validate.check_post(p, "3-review", r)
+    assert any("has 5 cards" in e for e in r.errors)
+
+
 def test_card_without_alt_text_is_rejected(post):
     r = rep()
     p = post("3-review", extra_files={"card-1-some-post.html": (

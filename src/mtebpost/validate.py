@@ -175,6 +175,13 @@ def check_post(path: pathlib.Path, stage: str, rep: Report) -> None:
             rep.error(where, f"{card.name} is numbered {m.group(1)} but this post has "
                               f"{n_parts} part(s)")
 
+    # A part can carry a carousel (card-1-a-*.png, card-1-b-*.png), up to Bluesky's limit
+    # of four images. Past that the publisher refuses, so catch it before scheduling.
+    for part in range(1, n_parts + 1):
+        n_img = len(list(path.parent.glob(f"card-{part}-*.png")))
+        if n_img > 4:
+            rep.error(where, f"part {part} has {n_img} cards; Bluesky takes at most 4 images")
+
     # Alt text lives inside the card, written there by render.py from the same data that
     # drew the image. A card without it ships an image-only payload, which is unreadable
     # to screen readers and to anyone whose client fails to load it.

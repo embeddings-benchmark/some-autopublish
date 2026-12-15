@@ -113,6 +113,8 @@ Cards are always numbered — `card-1-<slug>.html`/`.png`, even for a single-par
 `mteb-publish` can match each post part to its own card by filename alone. A thread adds
 `card-2-<slug>.*`, `card-3-<slug>.*` and so on; a part with no numbered card of its own is
 just text-only. `mteb-validate` rejects a bare `card.html`/`card.png`.
+One post part can carry a carousel of up to four images: name them
+`card-1-a-<slug>`, `card-1-b-<slug>`, ... and they attach in filename order.
 
 A candidate has only `post.md`. The rest appear as it earns them, so the stage is visible
 from the file list alone.

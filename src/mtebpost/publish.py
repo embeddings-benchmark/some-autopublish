@@ -69,8 +69,23 @@ def card_for(post_dir: pathlib.Path, index: int) -> pathlib.Path | None:
     worse than attaching none. Not every part needs a card, though: returning None here
     for index i just means part i is text-only, same as `media: none` for a whole post.
     """
-    matches = sorted(post_dir.glob(f"card-{index}-*.png"))
+    matches = cards_for(post_dir, index)
     return matches[0] if matches else None
+
+
+# Bluesky's limit for one images embed.
+MAX_IMAGES = 4
+
+
+def cards_for(post_dir: pathlib.Path, index: int) -> list[pathlib.Path]:
+    """Every card for the Nth post part, in filename order.
+
+    One part can carry a carousel: `card-1-a-text-video.png` and `card-1-b-video-only.png`
+    both belong to part 1, and attach in that order. Filename order *is* the carousel
+    order, so name them to sort the way they should be read (a-, b-, ...); a slug that
+    happens to sort the wrong way would silently reverse the story.
+    """
+    return sorted(post_dir.glob(f"card-{index}-*.png"))
 
 
 def show(post: pathlib.Path) -> int:
@@ -94,9 +109,13 @@ def show(post: pathlib.Path) -> int:
         print(f"\n--- {label}   [{n}/{BLUESKY_LIMIT} chars]{flag} ---\n")
         print(body)
 
-        card = card_for(d, i)
-        if card:
-            print(f"\n  attach: {card}")
+        cards = cards_for(d, i)
+        if len(cards) > MAX_IMAGES:
+            print(f"\n  !! {len(cards)} cards for this part; Bluesky takes {MAX_IMAGES}")
+            problems += 1
+        for n, card in enumerate(cards, 1):
+            which = f" (image {n} of {len(cards)})" if len(cards) > 1 else ""
+            print(f"\n  attach{which}: {card}")
             alt = ALT_IN_CARD.search(card.with_suffix(".html").read_text()) \
                 if card.with_suffix(".html").exists() else None
             if alt:
@@ -106,11 +125,12 @@ def show(post: pathlib.Path) -> int:
             else:
                 print("  !! no alt text found in the card — run mteb-render")
                 problems += 1
-        elif len(parts) == 1 and fm.get("media", "none") != "none":
-            print("\n  !! expected a card for this part and found none")
-            problems += 1
-        else:
-            print("\n  (no image — deliberate for this post)")
+        if not cards:
+            if len(parts) == 1 and fm.get("media", "none") != "none":
+                print("\n  !! expected a card for this part and found none")
+                problems += 1
+            else:
+                print("\n  (no image — deliberate for this post)")
 
     li = re.findall(r"```linkedin\n(.*?)\n```", text, re.S)
     if li:
@@ -256,6 +276,10 @@ def send(post: pathlib.Path, handle: str) -> None:
     over = [i for i, b in enumerate(parts, 1) if len(b) > BLUESKY_LIMIT]
     if over:
         sys.exit(f"post block(s) {over} exceed {BLUESKY_LIMIT} characters")
+    too_many = [i for i in range(1, len(parts) + 1) if len(cards_for(d, i)) > MAX_IMAGES]
+    if too_many:
+        sys.exit(f"post part(s) {too_many} have more than {MAX_IMAGES} cards; "
+                 "Bluesky takes that many images in one post")
 
     ses = _api("com.atproto.server.createSession",
                {"identifier": handle, "password": pw})
@@ -282,19 +306,19 @@ def send(post: pathlib.Path, handle: str) -> None:
             "langs": ["en"],
         }
 
-        card = card_for(d, i)
-        if card:
-            alt_m = ALT_IN_CARD.search(card.with_suffix(".html").read_text())
-            if not alt_m:
-                sys.exit(f"{card.name} has no alt text — run mteb-render")
-            blob = _api("com.atproto.repo.uploadBlob", card.read_bytes(),
-                        token, "image/png")["blob"]
-            w, h = png_size(card)
-            record["embed"] = {
-                "$type": "app.bsky.embed.images",
-                "images": [{"alt": alt_m.group(1), "image": blob,
-                            "aspectRatio": {"width": w, "height": h}}],
-            }
+        cards = cards_for(d, i)
+        if cards:
+            images = []
+            for card in cards:
+                alt_m = ALT_IN_CARD.search(card.with_suffix(".html").read_text())
+                if not alt_m:
+                    sys.exit(f"{card.name} has no alt text — run mteb-render")
+                blob = _api("com.atproto.repo.uploadBlob", card.read_bytes(),
+                            token, "image/png")["blob"]
+                w, h = png_size(card)
+                images.append({"alt": alt_m.group(1), "image": blob,
+                               "aspectRatio": {"width": w, "height": h}})
+            record["embed"] = {"$type": "app.bsky.embed.images", "images": images}
 
         # A thread is a reply chain: every part after the first points at the first as
         # root and at its immediate predecessor as parent.
