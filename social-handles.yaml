@@ -89,8 +89,30 @@ contributors:
       linkedin linked from their own GitHub profile (social_accounts) and from
       amirivojdan.com, checked 2026-10-13. No Bluesky handle in either place.
 
+  omkar-334:
+    bluesky: null
+    linkedin: https://www.linkedin.com/in/omkar-kabde/
+    affiliation: null
+    via: >-
+      linkedin linked from their own GitHub profile (social_accounts), checked 2026-12-15.
+      Their GitHub profile also links X; no Bluesky handle, so bluesky stays null.
+  isaac-chung:
+    bluesky: null
+    linkedin: https://www.linkedin.com/in/isaac-chung/
+    affiliation: null
+    via: >-
+      linkedin linked from isaac-chung.github.io, the website in their own GitHub bio,
+      checked 2026-12-15. GitHub social_accounts is empty and the site has no Bluesky
+      handle, so bluesky stays null.
+
 organizations:
   lightonai:
     bluesky: null
   jinaai:
     bluesky: null
+  mistralai:
+    bluesky: null
+    linkedin: https://www.linkedin.com/company/mistralai
+    via: >-
+      linkedin company page linked from mistral.ai, the website on their GitHub
+      organisation, checked 2026-12-15. No Bluesky handle on the site, so bluesky stays null.
