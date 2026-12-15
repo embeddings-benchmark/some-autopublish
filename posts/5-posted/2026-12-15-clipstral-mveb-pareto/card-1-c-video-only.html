@@ -1,0 +1,502 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Mistral-Multimodal-Embed-1B on MVEB(video, v1)</title>
+<!--
+  model_addition template: size-vs-score scatter with a shaded Pareto frontier.
+
+  Extracted from posts/5-posted/2026-08-03-bekko-thread/card-1-frontier.html once the
+  shape had proven itself once — see docs/card-design.md and mtebpost/model_release.py
+  for when this shape is the right pick (recommend_chart() returns "pareto" when the
+  subject is non-dominated: nothing both smaller and higher-scoring exists among peers).
+
+  Copy this file into the new post's folder as card-1-<slug>.html (or card-N-<slug>.html
+  for thread part N), fill in COPY below, and write #card-data with
+  mtebpost.model_release.pareto_card_data(cohort). Everything else — axis scaling, the
+  static/zero break, label collision avoidance, frontier shading, alt text — is generic
+  and does not need editing.
+
+  Form is emphasis (one hue + gray), not categorical: peers are context, not series
+  competing for identity, so they are deliberately not color-coded. Models carry their
+  full Hugging Face name, split across two lines at the "/" — an abbreviation saves room
+  but makes a claim harder to check against the leaderboard, and two models can
+  abbreviate to the same string.
+
+    uv run posts/<stage>/<id>/fetch.py
+    uv run mteb-render --card posts/<stage>/<id>/card-1-<slug>.html \
+      --out posts/<stage>/<id>/card-1-<slug>.png
+
+  PALETTE IS A PLACEHOLDER — swap the :root block only.
+-->
+
+<script type="application/json" id="card-data">
+{
+  "benchmark": "MVEB(video, v1)",
+  "n_tasks": 9,
+  "max_active_params": 10187000000,
+  "n_models": 26,
+  "points": [
+    {
+      "model": "Qwen/Qwen3-VL-Embedding-8B",
+      "x": 7522000000,
+      "total": 8145000000,
+      "y": 63.53
+    },
+    {
+      "model": "Qwen/Qwen3-VL-Embedding-2B",
+      "x": 1816000000,
+      "total": 2128000000,
+      "y": 62.3
+    },
+    {
+      "model": "LCO-Embedding/LCO-Embedding-Omni-7B",
+      "x": 8387000000,
+      "total": 8932000000,
+      "y": 61.7
+    },
+    {
+      "model": "LCO-Embedding/LCO-Embedding-Omni-3B",
+      "x": 4392000000,
+      "total": 4703000000,
+      "y": 61.57
+    },
+    {
+      "model": "microsoft/xclip-large-patch14",
+      "x": 574000000,
+      "total": 576000000,
+      "y": 58.56
+    },
+    {
+      "model": "BidirLM/BidirLM-Omni-2.5B-Embedding",
+      "x": 2130000000,
+      "total": 2445000000,
+      "y": 58.03
+    },
+    {
+      "model": "Tevatron/OmniEmbed-v0.1",
+      "x": 8387000000,
+      "total": 8932000000,
+      "y": 57.94
+    },
+    {
+      "model": "zhibinlan/UME-R1-7B",
+      "x": 7746000000,
+      "total": 8291000000,
+      "y": 57.5
+    },
+    {
+      "model": "zhibinlan/UME-R1-2B",
+      "x": 1976000000,
+      "total": 2209000000,
+      "y": 57.44
+    },
+    {
+      "model": "encord-team/ebind-audio-vision",
+      "x": 714000000,
+      "total": 764000000,
+      "y": 55.84
+    },
+    {
+      "model": "encord-team/ebind-full",
+      "x": 1739000000,
+      "total": 1790000000,
+      "y": 55.84
+    },
+    {
+      "model": "encord-team/ebind-points-vision",
+      "x": 1644000000,
+      "total": 1694000000,
+      "y": 55.84
+    },
+    {
+      "model": "Haon-Chen/e5-omni-7B",
+      "x": 8387000000,
+      "total": 8932000000,
+      "y": 55.68
+    },
+    {
+      "model": "Haon-Chen/e5-omni-3B",
+      "x": 4392000000,
+      "total": 4703000000,
+      "y": 55.67
+    },
+    {
+      "model": "microsoft/xclip-base-patch16",
+      "x": 194000000,
+      "total": 195000000,
+      "y": 55.6
+    },
+    {
+      "model": "facebook/pe-av-large",
+      "x": 2183000000,
+      "total": 2235000000,
+      "y": 55.22
+    },
+    {
+      "model": "jinaai/jina-embeddings-v5-omni-small",
+      "x": 1471000000,
+      "total": 1626000000,
+      "y": 55.21
+    },
+    {
+      "model": "nvidia/omni-embed-nemotron-3b",
+      "x": 4392000000,
+      "total": 4703000000,
+      "y": 54.65
+    },
+    {
+      "model": "facebook/pe-av-base",
+      "x": 982000000,
+      "total": 1034000000,
+      "y": 53.8
+    },
+    {
+      "model": "facebook/pe-av-small",
+      "x": 795000000,
+      "total": 847000000,
+      "y": 53.29
+    },
+    {
+      "model": "microsoft/xclip-base-patch32",
+      "x": 196000000,
+      "total": 197000000,
+      "y": 53.03
+    },
+    {
+      "model": "VLM2Vec/VLM2Vec-V2.0",
+      "x": 1976000000,
+      "total": 2209000000,
+      "y": 52.85
+    },
+    {
+      "model": "jinaai/jina-embeddings-v5-omni-nano",
+      "x": 887000000,
+      "total": 986000000,
+      "y": 48.91
+    },
+    {
+      "model": "Qwen/Qwen2.5-Omni-7B",
+      "x": 10187000000,
+      "total": 10732000000,
+      "y": 30.67
+    },
+    {
+      "model": "Qwen/Qwen2.5-Omni-3B",
+      "x": 5226000000,
+      "total": 5537000000,
+      "y": 30.08
+    },
+    {
+      "model": "mistralai/Mistral-Multimodal-Embed-1B",
+      "x": 1007000000,
+      "total": 1242000000,
+      "y": 58.94,
+      "subject": true
+    }
+  ],
+  "n_board": 34,
+  "n_unplaced": 8,
+  "n_unplaced_above": 0
+}
+</script>
+<script type="text/plain" id="alt-text">
+New model on MTEB: mistralai/Mistral-Multimodal-Embed-1B — No model of its size or smaller scores higher on MVEB(video, v1). Scatter plot of MVEB(video, v1) against Active parameters for 26 models with complete results and a published size. mistralai/Mistral-Multimodal-Embed-1B scores 58.94 at 1.007B active parameters. Compared against Qwen/Qwen3-VL-Embedding-8B at 7.522B, 63.53; Qwen/Qwen3-VL-Embedding-2B at 1.816B, 62.30; LCO-Embedding/LCO-Embedding-Omni-7B at 8.387B, 61.70; LCO-Embedding/LCO-Embedding-Omni-3B at 4.392B, 61.57; microsoft/xclip-large-patch14 at 574M, 58.56; BidirLM/BidirLM-Omni-2.5B-Embedding at 2.13B, 58.03; Tevatron/OmniEmbed-v0.1 at 8.387B, 57.94; zhibinlan/UME-R1-7B at 7.746B, 57.50; zhibinlan/UME-R1-2B at 1.976B, 57.44; encord-team/ebind-audio-vision at 714M, 55.84; encord-team/ebind-full at 1.739B, 55.84; encord-team/ebind-points-vision at 1.644B, 55.84; Haon-Chen/e5-omni-7B at 8.387B, 55.68; Haon-Chen/e5-omni-3B at 4.392B, 55.67; microsoft/xclip-base-patch16 at 194M, 55.60; facebook/pe-av-large at 2.183B, 55.22; jinaai/jina-embeddings-v5-omni-small at 1.471B, 55.21; nvidia/omni-embed-nemotron-3b at 4.392B, 54.65; facebook/pe-av-base at 982M, 53.80; facebook/pe-av-small at 795M, 53.29; microsoft/xclip-base-patch32 at 196M, 53.03; VLM2Vec/VLM2Vec-V2.0 at 1.976B, 52.85; jinaai/jina-embeddings-v5-omni-nano at 887M, 48.91; Qwen/Qwen2.5-Omni-7B at 10.187B, 30.67; Qwen/Qwen2.5-Omni-3B at 5.226B, 30.08. On the Pareto frontier (nothing is both smaller and higher-scoring): microsoft/xclip-base-patch16, microsoft/xclip-large-patch14, mistralai/Mistral-Multimodal-Embed-1B, Qwen/Qwen3-VL-Embedding-2B, Qwen/Qwen3-VL-Embedding-8B. Added to MTEB by omkar-334 · Results by isaac-chung · Model from Mistral AI. Source: MTEB, leaderboard.mteb.org.
+</script>
+
+<style>
+  :root {
+    --logo-uri: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEUAAABICAYAAACgEzj3AAAXrUlEQVR42s18e5RcVZnv79t7n1NVXf1Od4dO2qTz6sSESB5kRhDtDuMLcUbxWj2giOsykgygV+/gA+OsW1VKQGdAAYURZN2AiGIVOMhV14wMdvdiRodAgDxJms6j806/H1VdVafO3t/941T1I49+E9l/JNVrVZ0659vf4/f7fd8uwp9rMROIeOEPXi+d+67qrcK2riMgQKDWTH/nt3d8bvlvwSxAZGb8XWEWiHrX2fD00Q8In+8KEIpJ40Cyu/8PuzfVHc/fDwDQn80gAFY+1BwsmrviBV/F3PfqZD/ADGH7YNjoTHf337762dpnQzGW8UbSMzXI2p/sWRqonvcjkPyw9PmJCGBtoF2nyx1K/mj7p+d9G+EwIRJhutCF6tEsgAYAzWiJNOi8FWdj1TexatlI7uU/P/bN4Pyau53eLgeARURgZq0CQZVNDp7pfeutZQe+/r4EAEzr+8MsEAGvf+LoYntO8Ut2cWl1dqDHAMwAAQQIoaRVWozkyVNPbf/0vBvDzEKdtYWEMAhRMi3AiNtGAcRYYiY7Nmq1NHvXFrb6uE5nDEgIAhMAJiKpM0NaFhTOLZw3fz2ImkMxlnFget8diZB6z99vs4tKqp3+bkcQWQCRFyMENq5xenrdwCXVn90Qa/+PKNHjaoxBQIwoeGH41RV2UdF7SdqlYD6ZHup56WgjnRoddzNaETCiABtYYEOAIQYxACKAGQwCIMH2dL8iH3Zrf3boA1Zhyfuzg70uEVlnOQEAELORnHGMUL4vIxR6Uo1OepW3xQpLl627H1bBTdIftEACzAY+f6C37t7WB1qJol6MgoHpG6e+GbIFcKGz/yX8gQ1uKuESwQaBGdBCWkKnksn04MAbABAPYcrJtqPS8wVh+a4Wto/ZSTEAAoHBOXuQ9z8BQmdSJJRavuaayGIBgBABrQzH7JLFa56X5TV/xzDKTQ+6bmogq9MJl4AyOXdhZOl9rT9BlAzCM0vQLc0RA2Zy+rrvTXd3nLRLK3wkJBEJkrZfycISoVPJ8K7b1nSEYixn4p1CoHJUQfEMMnpRzj+NYRIiYAcKLxH14SaJKJmUf+Xtas67NmYHujI5L5AEVkSQzNpkB7sdNWfeF5b984FPIUqmPtykpm2VaNQgEqGdt649ke4+tTHT1/NbwxgwjLSbdVsTx4/c/spnFt2HMIv4DPMYG04AgvPBwgRi8pLFcAR5gUusteMMZbpVS6RBA2Ehbd/NJpsyYCjvoyMeBhCBjfCygNoM4FctaJgZfohGDZhpF1ErgI+vf2RftSwr8G9/aNsxtETdXEhP+zuqOj2fcLP6j0ZnyTCIaMRXiMZkUyNtP2ln4LBz9I02ASKuPlVXziQXGNcR+byMXAAOvyYSnM0IUnLF0i894PPAEM8M5xAxwizCzGLH5pWntjfWHkZL1J1pyABAvBEGzCSTnS+4/T1HVKBAMbM+J/A9Q7ky4BfZbOb/7os2OgIAUFiUB1Wj3kt0FuDKX0OkT7ti1oBclEyUyICZEGYBMMVnpfQTh+IQOzZfPpQdGtpstAtp+xUMu8ysmaHBcJlZ22XlvlRnx5+69h58MMwsBJjp1LEne8HmOFk+w8inIuazdtWQso1xs+3H43ekvAeYPUAHIva8b/auGW8kHYrF5I7PLf59uuP0dVq7p1RRuWUVlSoVLFGqsNSS/kKV6ur+df/xI3/dHt2YjgIs6iOQiMc1O+mfCjsgGHDHuFYuGxFIC2UL42SfAAAP8U4M50MxlvXhJuUZ8eKveGOjZ5iblj3X/WbbezK9nbdl+np+munvfSbd1/WDVHfXh17+ZMUn93/pL7vz0ITyKLZmIO7zz1/zoqxYeIVOdGnkEC15JUuo4grpdh59ofjNF6/dUb1JI0r5vD0hCRtlpNkheNMCczEZb2zU43GxsYQwZ6EFd/6mzFe18hHyF4REIAhAgMAwmYRhJ/Vkf3vr7Wfu+/BQroTxRAx4+deeKypYtXYjlB3QQ72v79q0snXGqJiZEAGFI0A0EvGq2BQ+W98MCTSjqrOBOypBVZ3gs3MYnf0gALDo7tc2KH9RPQtfKdjpouRg81v/uPaNMXRgAg9Z/fCb6+3Sil9SoGAJEQE6k80m+7e+cVNt9LxeNImsE4qdi1vCzCKay3mzlt7OtwvnveHJwXsCM2q+/yf/nDk1O+2yucvcRK8jBAgklCoqpaFT7Z/Y/YVlz09NEhjZiOrw8wU1l75vEUPbOps68/pnFp6cMDymuNQ5FQBgTzrAcGJsAcxkdjYUYxEn0iUP7X6vLChe5pEwWMwAM7vGsJS2fSOA56cQLzmDhOSG2P1fU77AZmZeSMIiZavB9z7X3ZLs7d4ab6z779kyjLoQdhgjHUzV/YQdyOsVw8WdQGADkPBPJQeEAXrqwd/ZZdVrng1UVl+rk4MwrsMwmoUQRbKg6ONBZX10zZNtN8Ubl/4izCyiMwylWS2THpslpHuSr+jUQEJYPgXmLDwtRJPtFzqbfXE0ix3X8+IQUSJTXLn67kBV9bVOX3dGu44Z5nZGs5vsz0pi5S8pf/zSbftXRMnz9HeMUUDEodgvZdu31nXCyfwvIgFVXG6rYLGyyyp9TueJP3S19/wEzNSycQLRKBwW8UbSqx9trVE+3+3ZwT5NBIsIwuP75GlFRMpknaxdWGL7g0XfAIhDq2bG4sXbAZYQDoudtyzdljpz7P1Of8+Ps0ODT2V7TmyWL/32o6eilw/lYfi4mgsaBAAov3WVKizxsesywDk1JMdW8zCJIE1miEmqhpXhmO0l8KnwsrHvVXg7VjRqEGax74v0nwD+85wbmAxOaWjwZFAhqklIJiLOSXPEXoJigDwLETEbTQCXpwvrSgF0jKL4FzREKIZciScOxVjG94IRJXOuRhuDqN+bv1wzWtBgpoEpgCgZxGKyvjJEVZ3gjr3N1BJt0JPmNs3NAADDbicbTcwjpJ1GAWkij4SABEAibZlEarKEMd6YC+Fwk4o3kpuHHmpUPZWIk0YjdMvZn/dEazMurD/famw891qTVedyeo07NPQnd2jQlVIQs+FzHIDBDDbC8hGSiV0HvnHV4LgVKA/pN+9Qf/HheVuUP/ApgAP4be/rie7u7+y6ifaoUShU14TuC6i/vO5DErye2dgkrYOU7Gpqa6SDY9SHi7GiZHIA7+D6Xxx/2jd3/o1Of1eGiOw8QSGPoBlBxEyCTDp1PwDsi184cMIARYl4Q/zYT4Pzqq/Xg0kAgCwILgObD67/2cEG8jykUS++6/VrRVHF98lfVAcp86QInE4OsZP6ccn+F+7c8cgmd9o9mGk1ssICiGCFb3tZUV1tk39O1Wq3v4cZrHOhQ0JZUgSLMXTq6H07blj41fG8JI+i1z918KqCqnkvcSblMBvpmZhdq7DUTnV3/BsBQO1dOz+hyi55DkLCOCkXXi7zyhORUsUVlO1s/9eDg099GohgWjlmhu3VunubKkpqV90nbatR+Qv8EALsOtCOc9xJJu597YZ3PTARCx9uwsWOfaWgovo+nezXIFaUA5ikFLLpdKda+NWmS0Sg8DGGgMkMuUSkADCxhwWYDWcHOx1VUXPdYnP9LYe+To8g3KQQ3eheFKMQMZiplagLwOfXP976bVNUshaCSox22vt279reFv3YAMKTlyWEMT0eHGGXOBeHAoaEJDCnaNHW3VvknPlbdSrhGWRUaqdhRZKN8AfJJPv21/Q9cVlLJDIbbdSp5acc5D9faEyaXOaS7KWPHaoqrCx601dUUqaHBrO5si7s4nIxePLIFgGprmZjRlpDfD76DMHZtCAll57GR2s8wTksptPbDcVYjqobo/+e0GOiRAZhFvXhJlXfxCoUYwmegqZLxGGA9tyy5Ew62duYTaePi2CxJYMlSlh+MXT62I8XPfvKP9Gi7+7fIYrK1xknoz0IPVL/89o1EQMkIASTGepa1/bVNa9PWROJxSTGMlgaDUkBQ7Oq+U6UwKNRszIcKy9cddXVEFziZlJvvPbZpTsAgmLmbpBgz0noArWMGESCtZs2g4PdyDWEp+D6AkS67v7dG+zC8i9C0jpio0ipw+xkYru/sPBxzyB8cQzj9ZzEPqIeAM+cLZAp6OyLROJDY7qrNHY/GTDC9oMT6bZD+x48MaVGVS4BrvzhgU2ypOJhESiQnM14OEOqFaqo7JrV2459yj5y5vodQBoRvjglP9dWqY80SzQ0oKEBJp+vFCU7Hte+gjtEQUmlcVIuctVnlIsbELSw/CrrZB5CPK4RaVYYrfqPGzKk3/2DvR+QZVWPsHFNdrA3SySEB8+ZNZG258z/64zOPoAv0C2hVbHpj11Mo7K1AC6iwGjkLQ7f88EzJtG3idhA+AoUAy6YXAa5DHYBIlVU6XO6jv/q0DeeftRzscmV43Ao5IHPguC3SNkwrquJhMrlLkFEEmA729elhS/4dyt+uK/OY9l/nnbIiHQQisn26OXPuWeOfpKdVJv0BZUMllgyWGqpQIkiUNrtPHr/4dam68ER9nTayZXQKJFZfc9LZRByg86kAM8IGDtYRsQwLAuKSfp87590T+ltXApxb2eOROnX1R8Pv+C78voPCtu3lkEB4uwR0dfxwsGtV3nc59HNk8cWkQgBYFcVFAsSAbDJodNzyj3nbaMEVYyRDf5Mi8ay5AuIvtNhyTl4XvO/Y4GilVe2Sn/BfJN1DBHEMCakPPWHVsEipTtOhHbfWvdMfbhJtVwsxDxhi2M29ZRRSPPdDx980K5a8KXsgMdy88bILS19PmHSQ326u33Zvjuu6J2w2TaN+/AaX3EGQuioBLU04IKonC7GaOjSu1+q8M1dsl2VVNRmEz0uEXHeKMKyLBUohHOm/eY9f1+3bcYjouO0QyfbSqWLhR7f/b3XlqnK6m0iEHwfWfZIik0nevRAz5Y9ty5/ZHZ7zSNAcN3TJz5i+/1/A+KFAAaZzSvJIwef2vOVK86cT2qgiwmrAWDVw4c+IgP2XzBEgNlty7bv/7cD0Q+fnGYrdVwPmXvv7wsWLrlsm6+wLERKgVmDSICEgJtKnM709Hzx1c/WPnv2Zly8ietRhpk2y5007/R2//Knj/2qcH7NdU5vdxa5Id2cJGKk7bPZMJy+jg9sv2HJS6PvQV00o3gGoVCMxXAjrNmb5o7T7BkkFGMZJdJrfnb4mkDF3Oucvh4HgJWfJ87lMqkz6awVLLbIDt6LcPiKlXtHKquYqlvWh5tUjkJjGsM4HG8k3bKR3JaN5LZEN7oTV5nc2NckpYqOymYCAEtZnwEJHk62PIb/g4iUm0oY5bM3rF10w6XRKBmw9yxqqrijZRTnGcYSs5kPzqkOpIdRtHfTPJ4hmxsaNAEgIRZDu8SAOBt35PUABoz0F0jhsxcB2BWKg+KTNkpeJ/2Hpgq3ZtGdYN5IgoikeiXbffoH7VHaP17OmG4Oijc26pWhsB345KbF6cxQci/RsYkn3JGTXNkZnqIYlT15DIxmgjFkmDJT6xB6bssLtrxarSsqmlTp3OUmk/BkTTuwlgT9be3db3zkyJY1L4+Liqd1HGX/R63yqvvBemlRIJBZ/8vTzyeOtG0a72RHczMEAOO6+o8krQYwM0iM5f3eP0wkyR1KZtzEwB4AiO+N8ORyyqoIgYhlSeF3ZUnVcnegM20yaW0yKZ0d7MmQv7BE+oP/glBMIhaapQNL4JU/2bNUlZb/q/QHlns6ug4EL5l7fXHtoh+BvHHQ8U6I6MTQY85gb0ZYPsnstUSG9StmwJisKioROpt5Zvemy46HYizzni4mDJtG0stvfqwI0rpGD/UbALb3ORJEsHVqwAhlr6lbs2JZflh4Jjapb4AAiG274AZVWOZ3k4MZeEc8jNPXq0la/2PNA69VxhtJDyfRc5poMblr04rDbip5q7B8QvkLFDyX0QAMEZFVVuFLd3fsT3d2/QPCLPJeMunqo4Pz/AB8bIwYM9DOABkmBiHD2j+bSVYwFwJsQDmNlI1gbYjBkm2yRzFxXGhM9NXrF2wbOnX0OtfJ7CblEypQpKS/UBpQOtXZ8fPBE0c27rptTYd31GYkH6qJx8TDoi36cveif1raRrZ/rUklNAlSOZlSk+0XnBroHDr5VlvuwNSMiJxH2gCTcX5tHOfrJKTFxtVEZKySOXa66+T2nbeuPTnRxFK8sVHn3vMcgP+3Pn7qckoPzYcR2VT36X17N68+ePYA5OQRbe5EWO23d/6Nqqz5NRsXnM1oIoCkLUWgEG7n4dsO3bn6X2bt9Fgu0a554uCddnH5d6QvoAQR3FTigDPYdd3rn6/bnz/BNlmmfl7Ue4HyTlO5ydrvvPE5VVy5laV6FwCQyZ4xiZ67D215z4OzjlVyO7jqod3vDlZWXe66buLEjhd/f+a+m5JTn8VlCsXiomNvJVWtauD8HApmZfcALL/5saLF391/Ve3W1voFt/6mbFTZfjukB3EBiPAOWrGYPG94va1EkkV9U9NwNxDvyMXsjW9M9SbzR1fCLN65Dzf+1DTN+IDTaGOcx5ve2Ts/ZifPOhcYY4lQTM5s6MZbdeGmiiXf27duyV071y0MN5W+c3NEHqeMzHa4AMTqe3aVpE4eH2przBGl6VSWXGt18R3/XiUX1N3Nlv8TirgCYChUnln+0NFf6eN7wm3Rj3XO2nnnMXpNM4AGjCdQXzhUcg+84CvPVqt5l93B0v4YwBUgJIloO/V1PXAwuu6PUzJMOCwQifCyrX+ah+KaP6jSyjqd6gfYGLAhkhapYAl0X8cB3Xv8r9761hUnEYnQjFj2eIad4qYqRMnU/uNrl1F51W9EYUmNcVKA0SBBlcIK1LKyG2vv3vXlI1toClgkAhCxubf1Uaukos4d7MrAOz3uHfg0rskOdGVVadVy7aYfBtEnEIqJGYnUOYNs+OXxRsvn/ytm9jHr/+7a+drP26I0MBVvpKVf+l2xO3/Jq7L0kmXuUJ9DIEkjB3A1SSml5RNu35kPHf7mqv+YELXm5IOFd728xi5b8Dqz1iAWlFPrRrQvBoRgYkamo2vlkf9z2YFphymAld/fW1a0sDLuK6+4elhqEwLZxGBbpq/rUztuXLJ7stcX2Yr5N4viimVustclkO1xMYjcjyQo1lozSYaytgAA9o7PbepXVubkwIL1wlfADDJeIaOzMDSBGYZ8QaGC9qXT7SGH4hAg4uD80h8F5lZd7SZ6HSfR5zqJfjc70OPYhcVLVSDwi6UP/M53vpHz8596t33XwBjOHbkd/hGGkfOUkCabJpLqPQu/3FSKaO647CSuPNIG5DHMms/xfbamr86RXv/IngXKZ3/a6evVDFIEKAIkiCxnoNu1ikpXlcxZdqUnK0ysDAiGKWc2Hi5hhqc7DKt4uZcGAPn8pVbBeJQdAFpWdXosN5Vo5Wwmd/I9d+Zn1CEDTydlYTIpcpzEgdFT1pP2klWrvEAsCCwUls+C0UTMBGYeUWMBIZUhSy0aLWyPbxTDh4kk5x5/xM+Ht5MBIZlZd8t9J7s8eSDC44yeGzCTPrTvv9xk30HpC0pmT+w+y7+yIlAsTGrwlfbX/nnXdPJJfK83/yJTmTPGdQxo9NT+yCuTzQpOpQ970kTDhMlWkJP+GYwmJmHYcxIere4ywxW+QjKZzG/2xRsdD52Om8UZjXHR/sT/TFOi/3bOZlj4ghYYBgzN3pSSkYFiWw8NJDk9eCvicT3dUfUws3hl08q3tJN5ySqaIwBkGNAMGGY4VmGpyg727evfcfiPuUnKiRPtkej653XfmbgqrrJAZPI3zcyGwVoGy2y37/RxcfrUd8BM2BvhSRz60QizOBi+/N9115FrOZXYS8onZaBEKX+xImFLk+jf7p5uv/rgN9fvmInsEI14YZIa6N6c6e8+YpfO8auCIqUCRdIumeNzk4Nn3PTQ59p++LEMIpOb3SWEWdTsi/vU2tWPUkHxjaR8w7+0AgZManA797R/vv2ejVNvYww/7Hpr6dYnryQLdcSaWYjdb31t1cuz1jMaNapeXlt3Cwv5PsEQzPxqqv3wIzvvuPLEFO99JNIXhbd/cPF3Wx9c/L0Dzyy6582f1t61+yZgvTUjjhK7EHcizOps23jXmuL3/H82Q4yTa2rXjgAAAABJRU5ErkJggg==");
+    --surface:        #fcfcfb;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --accent:         #3d7bff;
+    --peer:           #b9b7b0;
+    --gridline:       #e1e0d9;
+    --axis:           #c3c2b7;
+    --hairline:       rgba(11, 11, 11, 0.10);
+    --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  [data-mode="dark"] {
+    --surface:        #1a1a19;
+    --text-primary:   #ffffff;
+    --text-secondary: #c3c2b7;
+    --text-muted:     #898781;
+    --accent:         #5b8fff;
+    --peer:           #55534e;
+    --gridline:       #2c2c2a;
+    --axis:           #383835;
+    --hairline:       rgba(255, 255, 255, 0.10);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    width: 1200px; height: 1200px; overflow: hidden;
+    background: var(--surface); color: var(--text-primary);
+    font-family: var(--font-sans);
+    display: flex; flex-direction: column;
+    padding: 44px 56px 32px;
+  }
+
+  header { display: flex; justify-content: space-between; align-items: flex-start; }
+  .eyebrow {
+    font-size: 18px; font-weight: 600; letter-spacing: 0.05em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  h1 { font-size: 46px; font-weight: 640; letter-spacing: -0.02em; margin-top: 10px; }
+  .specs { font-size: 15px; color: var(--text-muted); margin-top: 8px; }
+  .subtitle { font-size: 22px; color: var(--text-secondary); margin-top: 5px; }
+
+  .brand { display: flex; align-items: center; gap: 12px; padding-top: 4px; }
+  .brand-name {
+    font-size: 30px; font-weight: 700; letter-spacing: 0.01em;
+    color: var(--text-primary);
+  }
+
+  .plot { flex: 1; margin-top: 34px; }
+  svg { width: 100%; height: 100%; display: block; overflow: visible; }
+  .grid { stroke: var(--gridline); stroke-width: 1; }
+  .axis-line { stroke: var(--axis); stroke-width: 1; }
+  .tick { fill: var(--text-muted); font-size: 18px; }
+  .axis-title { fill: var(--text-secondary); font-size: 19px; font-weight: 550; }
+  .peer-dot { fill: var(--peer); }
+  .subject-dot { fill: var(--accent); }
+  .subject-label { fill: var(--text-primary); font-size: 22px; font-weight: 640; }
+  .subject-org { fill: var(--text-secondary); font-size: 15px; }
+  .subject-score { fill: var(--text-secondary); font-size: 20px; }
+  .peer-label { fill: var(--text-muted); font-size: 17px; }
+  .peer-org { fill: var(--text-muted); font-size: 13px; opacity: 0.8; }
+  /* The frontier is drawn as a region, not a line: its top edge IS the boundary, so a
+     separate stroke along it only restates what the shading already says. */
+  .frontier-fill { fill: var(--accent); opacity: 0.09; stroke: none; }
+  .zero-note { fill: var(--text-muted); font-size: 15px; font-style: italic; }
+
+  footer {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    margin-top: 12px; padding-top: 14px; border-top: 1px solid var(--hairline);
+    font-size: 17px; color: var(--text-muted);
+  }
+  .foot-left { display: flex; flex-direction: column; gap: 5px; }
+  .source { font-size: 14px; color: var(--text-muted); }
+
+  .logo {
+    width: 39px; height: 41px; flex: none;
+    background: var(--logo-uri) left center / contain no-repeat;
+  }
+</style>
+
+<header>
+  <div>
+    <div class="eyebrow" id="eyebrow"></div>
+    <h1 id="title"></h1>
+    <div class="specs" id="specs"></div>
+    <div class="subtitle" id="subtitle"></div>
+  </div>
+  <div class="brand">
+    <span class="logo" role="img" aria-label="MTEB"></span>
+    <span class="brand-name">MTEB</span>
+  </div>
+</header>
+
+<div class="plot"><svg id="plot"></svg></div>
+
+<footer>
+  <div class="foot-left">
+    <span class="source">Source · MTEB (leaderboard.mteb.org)</span>
+  </div>
+  <span id="footer"></span>
+</footer>
+
+<script>
+// ---------------------------------------------------------------------------
+// COPY. Every sentence a human chose lives here, not in fetch.py, so editing a
+// word costs a re-render (seconds) rather than a re-fetch (minutes).
+// #card-data above supplies only query-derived values, written there by fetch.py.
+// ---------------------------------------------------------------------------
+const COPY = {
+  eyebrow: "New model on MTEB",     // TODO
+  title: "mistralai/Mistral-Multimodal-Embed-1B",
+  subtitle: "No model of its size or smaller scores higher on MVEB(video, v1)",
+  specs: "",   // built from card-data below: the scope is a count, not a sentence
+  x_label: "Active parameters",
+  footer: "Added to MTEB by omkar-334 · Results by isaac-chung · Model from Mistral AI",
+};
+
+// Per-model label placement overrides, keyed by full model name — presentation, same
+// rule as the copy above. Use when the automatic left/right split collides two labels.
+const LABEL_SIDE = {
+  "mistralai/Mistral-Multimodal-Embed-1B": "left",   // the right side runs into a peer and the frontier edge
+};
+
+const data = JSON.parse(document.getElementById("card-data").textContent);
+const d = {
+  ...COPY,
+  ...data,
+  y_label: data.benchmark,
+  context: "models with complete results and a published size",
+};
+const set = (id, v) => {
+  const n = document.getElementById(id);
+  if (n) n.textContent = v ?? "";
+};
+set("eyebrow", d.eyebrow); set("title", d.title); set("subtitle", d.subtitle);
+d.specs = `${d.n_board} models with complete results on ${d.n_tasks} tasks`
+  + (d.n_unplaced ? ` · ${d.n_unplaced} publish no size and are not plotted`
+       + (d.n_unplaced_above ? ` (${d.n_unplaced_above} scores higher)` : "") : "");
+set("specs", d.specs);
+set("footer", d.footer);
+if (d.mode === "dark") document.documentElement.dataset.mode = "dark";
+
+const svgEl = document.getElementById("plot");
+const box = svgEl.getBoundingClientRect();
+const W = Math.round(box.width), H = Math.round(box.height);
+svgEl.setAttribute("viewBox", `0 0 ${W} ${H}`);
+
+const M = { t: 30, r: 24, b: 58, l: 58 };
+const pts = d.points.filter(p => !p.reference);
+
+const hasZero = pts.some(p => p.x === 0);
+const ZERO_W = hasZero ? 74 : 0;
+const BREAK_W = hasZero ? 26 : 0;
+
+const nz = pts.filter(p => p.x > 0);
+const xs = nz.map(p => Math.log10(p.x)), ys = pts.map(p => p.y);
+const xmin = Math.floor(Math.min(...xs) * 2) / 2 - 0.15;
+const xmax = Math.ceil(Math.max(...xs) * 2) / 2 + 0.15;
+const pad = Math.max(2, (Math.max(...ys) - Math.min(...ys)) * 0.18);
+const ymin = Math.min(...ys) - pad, ymax = Math.max(...ys) + pad;
+
+const LOG_L = M.l + ZERO_W + BREAK_W;
+const X = v => v === 0
+  ? M.l + ZERO_W / 2
+  : LOG_L + (Math.log10(v) - xmin) / (xmax - xmin) * (W - LOG_L - M.r);
+const Y = v => H - M.b - (v - ymin) / (ymax - ymin) * (H - M.t - M.b);
+
+const fmt = n => n === 0 ? "0 (static)"
+  : n >= 1e9 ? (n/1e9) + "B" : n >= 1e6 ? Math.round(n/1e6) + "M" : Math.round(n/1e3) + "K";
+const svg = svgEl;
+const el = (t, a, txt) => {
+  const n = document.createElementNS("http://www.w3.org/2000/svg", t);
+  for (const k in a) n.setAttribute(k, a[k]);
+  if (txt != null) n.textContent = txt;
+  svg.appendChild(n); return n;
+};
+
+const yStep = (ymax - ymin) > 30 ? 10 : (ymax - ymin) > 12 ? 5 : 2;
+for (let v = Math.ceil(ymin / yStep) * yStep; v <= ymax; v += yStep) {
+  el("line", { x1: M.l, x2: W - M.r, y1: Y(v), y2: Y(v), class: "grid" });
+  el("text", { x: M.l - 12, y: Y(v) + 5, class: "tick", "text-anchor": "end" }, v);
+}
+const decades = [];
+for (let e = Math.ceil(xmin); e <= Math.floor(xmax); e++) decades.push(Math.pow(10, e));
+let xticks = decades;
+if (decades.length < 3) {
+  xticks = [];
+  for (let e = Math.floor(xmin); e <= Math.ceil(xmax); e++) {
+    for (const m of [1, 2, 5]) {
+      const v = m * Math.pow(10, e);
+      const lv = Math.log10(v);
+      if (lv >= xmin && lv <= xmax) xticks.push(v);
+    }
+  }
+}
+for (const v of xticks) {
+  el("text", { x: X(v), y: H - M.b + 26, class: "tick", "text-anchor": "middle" }, fmt(v));
+}
+if (hasZero) {
+  el("text", { x: X(0), y: H - M.b + 26, class: "tick", "text-anchor": "middle" }, "0");
+  el("text", { x: X(0), y: H - M.b + 44, class: "zero-note", "text-anchor": "middle" }, "static");
+}
+el("line", { x1: M.l, x2: W - M.r, y1: H - M.b, y2: H - M.b, class: "axis-line" });
+if (hasZero) {
+  const bx = M.l + ZERO_W + BREAK_W / 2, by = H - M.b;
+  el("rect", { x: bx - 9, y: by - 6, width: 18, height: 12, fill: "var(--surface)" });
+  for (const dx of [-4, 3]) {
+    el("line", { x1: bx + dx, y1: by + 7, x2: bx + dx + 6, y2: by - 7, class: "axis-line" });
+  }
+}
+el("text", { x: (M.l + W - M.r) / 2, y: H - 8, class: "axis-title", "text-anchor": "middle" }, d.x_label);
+el("text", { x: 0, y: 12, class: "axis-title", "text-anchor": "start" }, d.y_label);
+
+// Pareto frontier: the models no other model beats on both axes at once. Drawn as a
+// staircase, not a straight line between points, because that is the actual boundary
+// of what has been achieved: at a given size you can have the best score at or below
+// that size, not an interpolation between two models nobody has trained.
+const frontier = [...pts]
+  .sort((a, b) => a.x - b.x || b.y - a.y)
+  .reduce((acc, p) => {
+    if (!acc.length || p.y > acc[acc.length - 1].y) acc.push(p);
+    return acc;
+  }, []);
+
+if (frontier.length > 1) {
+  const X0 = M.l, X1 = W - M.r;
+  const last = frontier[frontier.length - 1];
+  let path = `M ${X0} ${Y(frontier[0].y)} L ${X(frontier[0].x)} ${Y(frontier[0].y)}`;
+  for (let i = 1; i < frontier.length; i++) {
+    path += ` L ${X(frontier[i].x)} ${Y(frontier[i - 1].y)}`;
+    path += ` L ${X(frontier[i].x)} ${Y(frontier[i].y)}`;
+  }
+  path += ` L ${X1} ${Y(last.y)}`;
+  const floor = H - M.b;
+  el("path", { d: `${path} L ${X1} ${floor} L ${X0} ${floor} Z`, class: "frontier-fill" });
+}
+
+const splitName = n => {
+  const i = n.indexOf("/");
+  return i === -1 ? [null, n] : [n.slice(0, i + 1), n.slice(i + 1)];
+};
+
+// Place a multi-line label above a point, always anchored *to the point* and running
+// inward. Widths are measured after insertion rather than estimated from character
+// count, because a guess is wrong exactly for the long HF names this card is full of.
+const labelBlock = (x, lines, side) => {
+  const anchor = (side ?? (x > W / 2 ? "right" : "left")) === "right" ? "end" : "start";
+  const els = lines.map(l =>
+    el("text", { x, y: l.y, class: l.cls, "text-anchor": anchor }, l.txt)
+  );
+  const w = Math.max(...els.map(t => t.getComputedTextLength()));
+  let lx = x;
+  if (anchor === "start" && x + w > W - 2) lx = Math.max(2, W - 2 - w);
+  if (anchor === "end" && x - w < 2) lx = Math.min(W - 2, 2 + w);
+  if (lx !== x) for (const t of els) t.setAttribute("x", lx);
+};
+
+const peers = pts.filter(p => !p.subject);
+const namePeers = peers.length <= 6;
+for (const p of peers) {
+  el("circle", { cx: X(p.x), cy: Y(p.y), r: 5, class: "peer-dot" });
+  if (!namePeers) continue;
+  const [org, name] = splitName(p.model);
+  labelBlock(X(p.x), [
+    ...(org ? [{ txt: org, cls: "peer-org", y: Y(p.y) - 26 }] : []),
+    { txt: name, cls: "peer-label", y: Y(p.y) - 12 },
+  ]);
+}
+for (const p of pts.filter(p => p.subject)) {
+  el("circle", { cx: X(p.x), cy: Y(p.y), r: 7.5, class: "subject-dot" });
+  const [org, name] = splitName(p.model);
+  const right = LABEL_SIDE[p.model] ? LABEL_SIDE[p.model] === "left" : X(p.x) > W / 2;
+  const lx = X(p.x) + (right ? -14 : 14);
+  const a = { x: lx, "text-anchor": right ? "end" : "start" };
+  if (org) el("text", { ...a, y: Y(p.y) - 26, class: "subject-org" }, org);
+  el("text", { ...a, y: Y(p.y) - 8, class: "subject-label" }, name);
+  el("text", { ...a, y: Y(p.y) + 13, class: "subject-score" }, p.y.toFixed(2));
+}
+
+window.__altText = [
+  `${d.eyebrow}: ${d.title} — ${d.subtitle}.`,
+  `Scatter plot of ${d.y_label} against ${d.x_label} for ${pts.length} ${d.context}.`,
+  pts.filter(p => p.subject)
+     .map(p => `${p.model} scores ${p.y.toFixed(2)} at ${fmt(p.x)} active parameters`)
+     .join("; ") + ".",
+  peers.length
+    ? "Compared against " + peers.map(p => `${p.model} at ${fmt(p.x)}, ${p.y.toFixed(2)}`).join("; ") + "."
+    : "",
+  frontier.length > 1
+    ? "On the Pareto frontier (nothing is both smaller and higher-scoring): "
+      + frontier.map(p => p.model).join(", ") + "."
+    : "",
+  `${d.footer}.`,
+  "Source: MTEB, leaderboard.mteb.org."
+].filter(Boolean).join(" ");
+</script>

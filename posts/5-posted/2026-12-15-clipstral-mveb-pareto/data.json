@@ -1,0 +1,2851 @@
+{
+  "generated": "2026-12-15",
+  "subject": "mistralai/Mistral-Multimodal-Embed-1B",
+  "boards": {
+    "MIEB(Multilingual)": {
+      "n_tasks": 130,
+      "n_complete": 42,
+      "n_placed_on_size_axis": 30,
+      "n_no_published_size": 12,
+      "no_published_size_scoring_higher": [
+        {
+          "model": "mongodb/voyage-multimodal-3",
+          "score": 63.79
+        }
+      ],
+      "subject_score": 57.34,
+      "subject_active_params": 1007000000,
+      "subject_total_params": 1242000000,
+      "subject_rank_by_mean": 5,
+      "non_dominated_by_active_params": true,
+      "dominated_by_total_params": [],
+      "nearest_smaller": {
+        "model": "google/siglip-so400m-patch14-384",
+        "score": 57.09,
+        "active_params": 841000000,
+        "gap": 0.25
+      },
+      "frontier": [
+        "openai/clip-vit-base-patch16",
+        "google/siglip-base-patch16-512",
+        "google/siglip-large-patch16-256",
+        "google/siglip-large-patch16-384",
+        "google/siglip-so400m-patch14-384",
+        "mistralai/Mistral-Multimodal-Embed-1B",
+        "jinaai/jina-embeddings-v5-omni-small",
+        "dnotitia/DNA-VL-STEER-2B"
+      ],
+      "per_task": {
+        "AROCocoOrder": 35.98,
+        "AROFlickrOrder": 47.68,
+        "AROVisualAttribution": 57.54,
+        "AROVisualRelation": 48.41,
+        "BLINKIT2IMultiChoice": 78.11,
+        "BLINKIT2IRetrieval": 45.27,
+        "BLINKIT2TMultiChoice": 37.33,
+        "BLINKIT2TRetrieval": 8.83,
+        "Birdsnap": 79.17,
+        "BirdsnapZeroShot": 85.09,
+        "CIFAR10": 26.07,
+        "CIFAR100": 9.47,
+        "CIFAR100Clustering": 22.23,
+        "CIFAR100ZeroShot": 5.23,
+        "CIFAR10Clustering": 9.46,
+        "CIFAR10ZeroShot": 17.9,
+        "CIRRIT2IRetrieval": 13.24,
+        "CLEVRCountZeroShot": 40.17,
+        "CLEVRZeroShot": 24.45,
+        "CUB200I2IRetrieval": 83.62,
+        "CVBenchCount": 22.21,
+        "CVBenchDepth": 49.5,
+        "CVBenchDistance": 47.17,
+        "CVBenchRelation": 47.85,
+        "Caltech101": 95.23,
+        "Caltech101ZeroShot": 82.87,
+        "Country211": 30.21,
+        "Country211ZeroShot": 45.03,
+        "DTD": 71.51,
+        "DTDZeroShot": 68.56,
+        "EDIST2ITRetrieval": 23.8,
+        "EuroSAT": 73.19,
+        "EuroSATZeroShot": 28.3,
+        "FER2013": 39.48,
+        "FER2013ZeroShot": 42.69,
+        "FGVCAircraft": 67.09,
+        "FGVCAircraftZeroShot": 66.07,
+        "FORBI2IRetrieval": 58.99,
+        "Fashion200kI2TRetrieval": 21.35,
+        "Fashion200kT2IRetrieval": 18.61,
+        "FashionIQIT2IRetrieval": 6.38,
+        "Flickr30kI2TRetrieval": 90.4,
+        "Flickr30kT2IRetrieval": 90.9,
+        "Food101Classification": 92.2,
+        "Food101ZeroShot": 95.21,
+        "GLDv2I2IRetrieval": 29.69,
+        "GLDv2I2TRetrieval": 91.06,
+        "GTSRB": 55.53,
+        "GTSRBZeroShot": 53.82,
+        "HatefulMemesI2TRetrieval": 74.17,
+        "HatefulMemesT2IRetrieval": 78.26,
+        "ImageCoDe": 13.86,
+        "ImageCoDeT2IRetrieval": 12.9,
+        "ImageNet10Clustering": 93.73,
+        "ImageNetDog15Clustering": 83.1,
+        "Imagenet1k": 74.39,
+        "Imagenet1kZeroShot": 80.57,
+        "InfoSeekIT2ITRetrieval": 14.47,
+        "InfoSeekIT2TRetrieval": 1.58,
+        "METI2IRetrieval": 40.5,
+        "MNIST": 90.36,
+        "MNISTZeroShot": 88.66,
+        "MSCOCOI2TRetrieval": 65.19,
+        "MSCOCOT2IRetrieval": 69.65,
+        "MemotionI2TRetrieval": 94.51,
+        "MemotionT2IRetrieval": 97.58,
+        "NIGHTSI2IRetrieval": 25.25,
+        "OVENIT2ITRetrieval": 8.16,
+        "OVENIT2TRetrieval": 1.51,
+        "OxfordFlowersClassification": 99.2,
+        "OxfordPets": 88.88,
+        "OxfordPetsZeroShot": 96.24,
+        "PatchCamelyon": 67.23,
+        "PatchCamelyonZeroShot": 57.48,
+        "RESISC45": 87.97,
+        "RESISC45ZeroShot": 75.92,
+        "ROxfordEasyI2IRetrieval": 29.41,
+        "ROxfordHardI2IRetrieval": 5.28,
+        "ROxfordMediumI2IRetrieval": 17.11,
+        "RP2kI2IRetrieval": 66.26,
+        "RParisEasyI2IRetrieval": 8.81,
+        "RParisHardI2IRetrieval": 0.11,
+        "RParisMediumI2IRetrieval": 2.53,
+        "RenderedSST2": 60.9,
+        "SOPI2IRetrieval": 63.54,
+        "STL10": 97.6,
+        "STL10ZeroShot": 97.85,
+        "STS12VisualSTS": 60.52,
+        "STS13VisualSTS": 61.16,
+        "STS14VisualSTS": 57.03,
+        "STS15VisualSTS": 72.81,
+        "STS16VisualSTS": 71.05,
+        "SUN397": 73.16,
+        "SUN397ZeroShot": 74.91,
+        "SciMMIRI2TRetrieval": 48.76,
+        "SciMMIRT2IRetrieval": 50.49,
+        "SketchyI2IRetrieval": 58.94,
+        "StanfordCars": 93.66,
+        "StanfordCarsI2IRetrieval": 88.99,
+        "StanfordCarsZeroShot": 95.25,
+        "SugarCrepe": 84.6,
+        "TUBerlinT2IRetrieval": 96.19,
+        "TinyImageNetClustering": 51.75,
+        "UCF101": 88.82,
+        "UCF101ZeroShot": 70.75,
+        "VOC2007": 61.74,
+        "VQA2IT2TRetrieval": 1.1,
+        "VidoreArxivQARetrieval": 52.86,
+        "VidoreDocVQARetrieval": 33.53,
+        "VidoreInfoVQARetrieval": 70.75,
+        "VidoreShiftProjectRetrieval": 46.8,
+        "VidoreSyntheticDocQAAIRetrieval": 70.5,
+        "VidoreSyntheticDocQAEnergyRetrieval": 77.13,
+        "VidoreSyntheticDocQAGovernmentReportsRetrieval": 77.63,
+        "VidoreSyntheticDocQAHealthcareIndustryRetrieval": 83.75,
+        "VidoreTabfquadRetrieval": 84.57,
+        "VidoreTatdqaRetrieval": 28.21,
+        "VisualNewsI2TRetrieval": 50.2,
+        "VisualNewsT2IRetrieval": 49.22,
+        "VisualSTS-b-Eng": 58.93,
+        "VisualSTS-b-Multilingual": 51.41,
+        "VisualSTS17Eng": 78.12,
+        "VisualSTS17Multilingual": 49.23,
+        "VizWizIT2TRetrieval": 4.92,
+        "WITT2IRetrieval": 77.13,
+        "WebQAT2ITRetrieval": 43.55,
+        "WebQAT2TRetrieval": 33.16,
+        "Winoground": 13.5,
+        "XFlickr30kCoT2IRetrieval": 84.19,
+        "XM3600T2IRetrieval": 68.54
+      },
+      "cohort": [
+        {
+          "model": "dnotitia/DNA-VL-STEER-2B",
+          "score": 67.53,
+          "active_params": 1816000000,
+          "total_params": 2128000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2026-08-27",
+          "languages": [
+            "Arabic",
+            "Bengali",
+            "Chinese",
+            "Croatian",
+            "Cusco Quechua",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Filipino",
+            "Finnish",
+            "French",
+            "German",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Korean",
+            "Maori",
+            "Modern Greek (1453-)",
+            "Norwegian",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Romanian",
+            "Russian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Swedish",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Vietnamese"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "jinaai/jina-embeddings-v5-omni-small",
+          "score": 65.07,
+          "active_params": 1471000000,
+          "total_params": 1626000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2026-04-01",
+          "languages": [
+            "Afrikaans",
+            "Arabic",
+            "Armenian",
+            "Azerbaijani",
+            "Basque",
+            "Belarusian",
+            "Bengali",
+            "Bulgarian",
+            "Burmese",
+            "Catalan",
+            "Cebuano",
+            "Chinese",
+            "Croatian",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Estonian",
+            "Finnish",
+            "French",
+            "Galician",
+            "Georgian",
+            "German",
+            "Gujarati",
+            "Haitian",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Icelandic",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Javanese",
+            "Kannada",
+            "Kazakh",
+            "Khmer",
+            "Kirghiz",
+            "Korean",
+            "Lao",
+            "Latvian",
+            "Lithuanian",
+            "Macedonian",
+            "Malay (macrolanguage)",
+            "Malayalam",
+            "Marathi",
+            "Modern Greek (1453-)",
+            "Mongolian",
+            "Nepali (macrolanguage)",
+            "Norwegian",
+            "Norwegian Bokm\u00e5l",
+            "Norwegian Nynorsk",
+            "Panjabi",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Quechua (Latin)",
+            "Romanian",
+            "Russian",
+            "Sinhala",
+            "Slovak",
+            "Slovenian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Tagalog",
+            "Tamil",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Urdu",
+            "Vietnamese",
+            "Welsh",
+            "Yoruba"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "mongodb/voyage-multimodal-3",
+          "score": 63.79,
+          "active_params": null,
+          "total_params": null,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-11-10",
+          "languages": [],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "royokong/e5-v",
+          "score": 58.16,
+          "active_params": 7830000000,
+          "total_params": 8355000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-07-17",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "mistralai/Mistral-Multimodal-Embed-1B",
+          "score": 57.34,
+          "active_params": 1007000000,
+          "total_params": 1242000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2026-11-30",
+          "languages": [
+            "Arabic",
+            "Bengali",
+            "Chinese",
+            "Croatian",
+            "Cusco Quechua",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Filipino",
+            "Finnish",
+            "French",
+            "German",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Korean",
+            "Maori",
+            "Modern Greek (1453-)",
+            "Norwegian",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Romanian",
+            "Russian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Swedish",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Vietnamese"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "google/siglip-so400m-patch14-384",
+          "score": 57.09,
+          "active_params": 841000000,
+          "total_params": 878000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "google/siglip-large-patch16-384",
+          "score": 57.03,
+          "active_params": 620000000,
+          "total_params": 652000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "google/siglip-large-patch16-256",
+          "score": 55.15,
+          "active_params": 619000000,
+          "total_params": 652000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "google/siglip-base-patch16-512",
+          "score": 54.95,
+          "active_params": 179000000,
+          "total_params": 204000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "jinaai/jina-embeddings-v5-omni-nano",
+          "score": 54.5,
+          "active_params": 887000000,
+          "total_params": 986000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2026-04-01",
+          "languages": [
+            "Afrikaans",
+            "Arabic",
+            "Armenian",
+            "Azerbaijani",
+            "Basque",
+            "Belarusian",
+            "Bengali",
+            "Bulgarian",
+            "Burmese",
+            "Catalan",
+            "Cebuano",
+            "Chinese",
+            "Croatian",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Estonian",
+            "Finnish",
+            "French",
+            "Galician",
+            "Georgian",
+            "German",
+            "Gujarati",
+            "Haitian",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Icelandic",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Javanese",
+            "Kannada",
+            "Kazakh",
+            "Khmer",
+            "Kirghiz",
+            "Korean",
+            "Lao",
+            "Latvian",
+            "Lithuanian",
+            "Macedonian",
+            "Malay (macrolanguage)",
+            "Malayalam",
+            "Marathi",
+            "Modern Greek (1453-)",
+            "Mongolian",
+            "Nepali (macrolanguage)",
+            "Norwegian",
+            "Norwegian Bokm\u00e5l",
+            "Norwegian Nynorsk",
+            "Panjabi",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Quechua (Latin)",
+            "Romanian",
+            "Russian",
+            "Sinhala",
+            "Slovak",
+            "Slovenian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Tagalog",
+            "Tamil",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Urdu",
+            "Vietnamese",
+            "Welsh",
+            "Yoruba"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "laion/CLIP-ViT-bigG-14-laion2B-39B-b160k",
+          "score": 54.23,
+          "active_params": 2476000000,
+          "total_params": 2540000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-01-23",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "google/siglip-base-patch16-384",
+          "score": 54.21,
+          "active_params": 179000000,
+          "total_params": 203000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "QuanSun/EVA02-CLIP-bigE-14-plus",
+          "score": 53.47,
+          "active_params": null,
+          "total_params": 5000000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-04-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "laion/CLIP-ViT-L-14-DataComp.XL-s13B-b90K",
+          "score": 53.44,
+          "active_params": 390000000,
+          "total_params": 428000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-04-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "google/siglip-base-patch16-256-multilingual",
+          "score": 53.09,
+          "active_params": 179000000,
+          "total_params": 371000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+          "score": 52.67,
+          "active_params": 936000000,
+          "total_params": 986000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2022-09-15",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "laion/CLIP-ViT-g-14-laion2B-s34B-b88K",
+          "score": 52.37,
+          "active_params": null,
+          "total_params": 1367000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-03-06",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "QuanSun/EVA02-CLIP-bigE-14",
+          "score": 52.25,
+          "active_params": null,
+          "total_params": 4700000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-04-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "google/siglip-base-patch16-256",
+          "score": 51.98,
+          "active_params": 179000000,
+          "total_params": 203000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "google/siglip-base-patch16-224",
+          "score": 50.88,
+          "active_params": 179000000,
+          "total_params": 203000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+          "score": 50.63,
+          "active_params": 390000000,
+          "total_params": 428000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2022-09-15",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "TIGER-Lab/VLM2Vec-LoRA",
+          "score": 50.46,
+          "active_params": 4063000000,
+          "total_params": 4162000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-10-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "TIGER-Lab/VLM2Vec-Full",
+          "score": 50.38,
+          "active_params": 4048000000,
+          "total_params": 4147000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-10-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "openai/clip-vit-large-patch14",
+          "score": 49.89,
+          "active_params": 390000000,
+          "total_params": 428000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2021-02-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "laion/CLIP-ViT-B-16-DataComp.XL-s13B-b90K",
+          "score": 49.64,
+          "active_params": null,
+          "total_params": 150000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-04-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "QuanSun/EVA02-CLIP-L-14",
+          "score": 47.29,
+          "active_params": null,
+          "total_params": 428000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-04-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "openai/clip-vit-base-patch16",
+          "score": 46.2,
+          "active_params": 124000000,
+          "total_params": 150000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2021-02-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Salesforce/blip-itm-large-coco",
+          "score": 45.94,
+          "active_params": 423000000,
+          "total_params": 446000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-08-01",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "laion/CLIP-ViT-B-32-laion2B-s34B-b79K",
+          "score": 45.22,
+          "active_params": 126000000,
+          "total_params": 151000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2022-09-15",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "jinaai/jina-clip-v1",
+          "score": 44.85,
+          "active_params": null,
+          "total_params": 223000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-05-30",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "Salesforce/blip-itm-base-coco",
+          "score": 44.65,
+          "active_params": 200000000,
+          "total_params": 224000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-08-01",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Salesforce/blip-itm-large-flickr",
+          "score": 44.43,
+          "active_params": 423000000,
+          "total_params": 446000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-08-01",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "laion/CLIP-ViT-B-32-DataComp.XL-s13B-b90K",
+          "score": 44.26,
+          "active_params": null,
+          "total_params": 151000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-04-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "kakaobrain/align-base",
+          "score": 44.23,
+          "active_params": 149000000,
+          "total_params": 172000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-02-24",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "BAAI/bge-visualized-m3",
+          "score": 43.75,
+          "active_params": null,
+          "total_params": 873000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-06-06",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "Salesforce/blip-itm-base-flickr",
+          "score": 43.02,
+          "active_params": 200000000,
+          "total_params": 224000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-08-01",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "BAAI/bge-visualized-base",
+          "score": 41.65,
+          "active_params": null,
+          "total_params": 196000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-06-06",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "QuanSun/EVA02-CLIP-B-16",
+          "score": 41.45,
+          "active_params": null,
+          "total_params": 149000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2023-04-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "openai/clip-vit-base-patch32",
+          "score": 41.43,
+          "active_params": 126000000,
+          "total_params": 151000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2021-02-26",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Salesforce/blip2-opt-2.7b",
+          "score": 39.73,
+          "active_params": 3611000000,
+          "total_params": 3740000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-03-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Salesforce/blip2-opt-6.7b-coco",
+          "score": 39.65,
+          "active_params": 7544000000,
+          "total_params": 7750000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-03-31",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "nomic-ai/nomic-embed-vision-v1.5",
+          "score": 39.27,
+          "active_params": null,
+          "total_params": 93000000,
+          "n_tasks": 130,
+          "n_benchmark_tasks": 130,
+          "release_date": "2024-06-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text"
+          ],
+          "complete": true,
+          "plottable": false
+        }
+      ]
+    },
+    "MVEB(text, video, v1)": {
+      "n_tasks": 19,
+      "n_complete": 25,
+      "n_placed_on_size_axis": 25,
+      "n_no_published_size": 0,
+      "no_published_size_scoring_higher": [],
+      "subject_score": 56.13,
+      "subject_active_params": 1007000000,
+      "subject_total_params": 1242000000,
+      "subject_rank_by_mean": 4,
+      "non_dominated_by_active_params": true,
+      "dominated_by_total_params": [],
+      "nearest_smaller": {
+        "model": "encord-team/ebind-audio-vision",
+        "score": 53.76,
+        "active_params": 714000000,
+        "gap": 2.37
+      },
+      "frontier": [
+        "microsoft/xclip-base-patch16",
+        "microsoft/xclip-large-patch14",
+        "encord-team/ebind-audio-vision",
+        "mistralai/Mistral-Multimodal-Embed-1B",
+        "Qwen/Qwen3-VL-Embedding-2B",
+        "Qwen/Qwen3-VL-Embedding-8B"
+      ],
+      "per_task": {
+        "AVMemeExamT2VRetrieval": 41.98,
+        "AVMemeVideoClassification": 47.11,
+        "ActivityNetCaptionsT2VRetrieval": 71.79,
+        "AudioCapsAVT2VRetrieval": 22.54,
+        "BreakfastClassification": 48.25,
+        "DiDeMoV2TRetrieval": 66.46,
+        "HumanAnimalCartoonVPairClassification": 82.42,
+        "Kinetics400ZeroShot": 70.81,
+        "Kinetics700V": 55.02,
+        "MELDVideoZeroShot": 15.14,
+        "MSVDV2TRetrieval": 87.47,
+        "OmniVideoBenchVideoCentricQA": 24.36,
+        "Panda70MT2VRetrieval": 83.09,
+        "RAVDESSVideoClustering": 10.16,
+        "UCF101VideoZeroShotClassification": 87.76,
+        "VALOR32KT2VRetrieval": 63.15,
+        "VATEXT2VRetrieval": 82.13,
+        "VGGSoundV": 46.23,
+        "WorldSenseVideoZeroShot": 60.55
+      },
+      "cohort": [
+        {
+          "model": "Qwen/Qwen3-VL-Embedding-8B",
+          "score": 60.85,
+          "active_params": 7522000000,
+          "total_params": 8145000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2026-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Qwen/Qwen3-VL-Embedding-2B",
+          "score": 58.15,
+          "active_params": 1816000000,
+          "total_params": 2128000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2026-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "LCO-Embedding/LCO-Embedding-Omni-7B",
+          "score": 56.79,
+          "active_params": 8387000000,
+          "total_params": 8932000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-10-15",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "mistralai/Mistral-Multimodal-Embed-1B",
+          "score": 56.13,
+          "active_params": 1007000000,
+          "total_params": 1242000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2026-11-30",
+          "languages": [
+            "Arabic",
+            "Bengali",
+            "Chinese",
+            "Croatian",
+            "Cusco Quechua",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Filipino",
+            "Finnish",
+            "French",
+            "German",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Korean",
+            "Maori",
+            "Modern Greek (1453-)",
+            "Norwegian",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Romanian",
+            "Russian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Swedish",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Vietnamese"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "LCO-Embedding/LCO-Embedding-Omni-3B",
+          "score": 54.82,
+          "active_params": 4392000000,
+          "total_params": 4703000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-10-23",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Haon-Chen/e5-omni-7B",
+          "score": 54.08,
+          "active_params": 8387000000,
+          "total_params": 8932000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2026-01-06",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "encord-team/ebind-points-vision",
+          "score": 53.77,
+          "active_params": 1644000000,
+          "total_params": 1694000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-11-19",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "encord-team/ebind-audio-vision",
+          "score": 53.76,
+          "active_params": 714000000,
+          "total_params": 764000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-11-19",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "encord-team/ebind-full",
+          "score": 53.76,
+          "active_params": 1739000000,
+          "total_params": 1790000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-11-19",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "zhibinlan/UME-R1-7B",
+          "score": 53.26,
+          "active_params": 7746000000,
+          "total_params": 8291000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-11-10",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "facebook/pe-av-large",
+          "score": 52.39,
+          "active_params": 2183000000,
+          "total_params": 2235000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-12-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "zhibinlan/UME-R1-2B",
+          "score": 51.5,
+          "active_params": 1976000000,
+          "total_params": 2209000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-11-10",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Tevatron/OmniEmbed-v0.1",
+          "score": 51.33,
+          "active_params": 8387000000,
+          "total_params": 8932000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-04-12",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "facebook/pe-av-small",
+          "score": 50.25,
+          "active_params": 795000000,
+          "total_params": 847000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-12-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "facebook/pe-av-base",
+          "score": 49.7,
+          "active_params": 982000000,
+          "total_params": 1034000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-12-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Haon-Chen/e5-omni-3B",
+          "score": 48.42,
+          "active_params": 4392000000,
+          "total_params": 4703000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2026-01-06",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "jinaai/jina-embeddings-v5-omni-small",
+          "score": 48.37,
+          "active_params": 1471000000,
+          "total_params": 1626000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2026-04-01",
+          "languages": [
+            "Afrikaans",
+            "Arabic",
+            "Armenian",
+            "Azerbaijani",
+            "Basque",
+            "Belarusian",
+            "Bengali",
+            "Bulgarian",
+            "Burmese",
+            "Catalan",
+            "Cebuano",
+            "Chinese",
+            "Croatian",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Estonian",
+            "Finnish",
+            "French",
+            "Galician",
+            "Georgian",
+            "German",
+            "Gujarati",
+            "Haitian",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Icelandic",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Javanese",
+            "Kannada",
+            "Kazakh",
+            "Khmer",
+            "Kirghiz",
+            "Korean",
+            "Lao",
+            "Latvian",
+            "Lithuanian",
+            "Macedonian",
+            "Malay (macrolanguage)",
+            "Malayalam",
+            "Marathi",
+            "Modern Greek (1453-)",
+            "Mongolian",
+            "Nepali (macrolanguage)",
+            "Norwegian",
+            "Norwegian Bokm\u00e5l",
+            "Norwegian Nynorsk",
+            "Panjabi",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Quechua (Latin)",
+            "Romanian",
+            "Russian",
+            "Sinhala",
+            "Slovak",
+            "Slovenian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Tagalog",
+            "Tamil",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Urdu",
+            "Vietnamese",
+            "Welsh",
+            "Yoruba"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "VLM2Vec/VLM2Vec-V2.0",
+          "score": 44.87,
+          "active_params": 1976000000,
+          "total_params": 2209000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-04-30",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "microsoft/xclip-large-patch14",
+          "score": 42.88,
+          "active_params": 574000000,
+          "total_params": 576000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2022-08-04",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "microsoft/xclip-base-patch16",
+          "score": 38.41,
+          "active_params": 194000000,
+          "total_params": 195000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2022-08-04",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "jinaai/jina-embeddings-v5-omni-nano",
+          "score": 37.01,
+          "active_params": 887000000,
+          "total_params": 986000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2026-04-01",
+          "languages": [
+            "Afrikaans",
+            "Arabic",
+            "Armenian",
+            "Azerbaijani",
+            "Basque",
+            "Belarusian",
+            "Bengali",
+            "Bulgarian",
+            "Burmese",
+            "Catalan",
+            "Cebuano",
+            "Chinese",
+            "Croatian",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Estonian",
+            "Finnish",
+            "French",
+            "Galician",
+            "Georgian",
+            "German",
+            "Gujarati",
+            "Haitian",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Icelandic",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Javanese",
+            "Kannada",
+            "Kazakh",
+            "Khmer",
+            "Kirghiz",
+            "Korean",
+            "Lao",
+            "Latvian",
+            "Lithuanian",
+            "Macedonian",
+            "Malay (macrolanguage)",
+            "Malayalam",
+            "Marathi",
+            "Modern Greek (1453-)",
+            "Mongolian",
+            "Nepali (macrolanguage)",
+            "Norwegian",
+            "Norwegian Bokm\u00e5l",
+            "Norwegian Nynorsk",
+            "Panjabi",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Quechua (Latin)",
+            "Romanian",
+            "Russian",
+            "Sinhala",
+            "Slovak",
+            "Slovenian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Tagalog",
+            "Tamil",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Urdu",
+            "Vietnamese",
+            "Welsh",
+            "Yoruba"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "microsoft/xclip-base-patch32",
+          "score": 35.93,
+          "active_params": 196000000,
+          "total_params": 197000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2022-08-04",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "nvidia/omni-embed-nemotron-3b",
+          "score": 35.85,
+          "active_params": 4392000000,
+          "total_params": 4703000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-10-01",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Qwen/Qwen2.5-Omni-7B",
+          "score": 10.42,
+          "active_params": 10187000000,
+          "total_params": 10732000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-03-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Qwen/Qwen2.5-Omni-3B",
+          "score": 7.81,
+          "active_params": 5226000000,
+          "total_params": 5537000000,
+          "n_tasks": 19,
+          "n_benchmark_tasks": 19,
+          "release_date": "2025-04-30",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        }
+      ]
+    },
+    "MVEB(video, v1)": {
+      "n_tasks": 9,
+      "n_complete": 34,
+      "n_placed_on_size_axis": 26,
+      "n_no_published_size": 8,
+      "no_published_size_scoring_higher": [],
+      "subject_score": 58.94,
+      "subject_active_params": 1007000000,
+      "subject_total_params": 1242000000,
+      "subject_rank_by_mean": 5,
+      "non_dominated_by_active_params": true,
+      "dominated_by_total_params": [],
+      "nearest_smaller": {
+        "model": "microsoft/xclip-large-patch14",
+        "score": 58.56,
+        "active_params": 574000000,
+        "gap": 0.38
+      },
+      "frontier": [
+        "microsoft/xclip-base-patch16",
+        "microsoft/xclip-large-patch14",
+        "mistralai/Mistral-Multimodal-Embed-1B",
+        "Qwen/Qwen3-VL-Embedding-2B",
+        "Qwen/Qwen3-VL-Embedding-8B"
+      ],
+      "per_task": {
+        "AVMemeVideoClassification": 47.11,
+        "BreakfastClassification": 48.25,
+        "HMDB51Classification": 68.02,
+        "HumanAnimalCartoonVPairClassification": 82.42,
+        "Kinetics600V": 65.49,
+        "MELDVideoClassification": 15.72,
+        "MusicAVQAVPairClassification": 73.19,
+        "RAVDESSAVVPairClassification": 62.6,
+        "WorldSenseVideoClassification": 67.62
+      },
+      "cohort": [
+        {
+          "model": "Qwen/Qwen3-VL-Embedding-8B",
+          "score": 63.53,
+          "active_params": 7522000000,
+          "total_params": 8145000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2026-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Qwen/Qwen3-VL-Embedding-2B",
+          "score": 62.3,
+          "active_params": 1816000000,
+          "total_params": 2128000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2026-01-08",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "LCO-Embedding/LCO-Embedding-Omni-7B",
+          "score": 61.7,
+          "active_params": 8387000000,
+          "total_params": 8932000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-10-15",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "LCO-Embedding/LCO-Embedding-Omni-3B",
+          "score": 61.57,
+          "active_params": 4392000000,
+          "total_params": 4703000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-10-23",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "mistralai/Mistral-Multimodal-Embed-1B",
+          "score": 58.94,
+          "active_params": 1007000000,
+          "total_params": 1242000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2026-11-30",
+          "languages": [
+            "Arabic",
+            "Bengali",
+            "Chinese",
+            "Croatian",
+            "Cusco Quechua",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Filipino",
+            "Finnish",
+            "French",
+            "German",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Korean",
+            "Maori",
+            "Modern Greek (1453-)",
+            "Norwegian",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Romanian",
+            "Russian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Swedish",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Vietnamese"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "microsoft/xclip-large-patch14",
+          "score": 58.56,
+          "active_params": 574000000,
+          "total_params": 576000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2022-08-04",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "BidirLM/BidirLM-Omni-2.5B-Embedding",
+          "score": 58.03,
+          "active_params": 2130000000,
+          "total_params": 2445000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2026-04-07",
+          "languages": [
+            "Afrikaans",
+            "Albanian",
+            "Amharic",
+            "Arabic",
+            "Armenian",
+            "Azerbaijani",
+            "Basque",
+            "Belarusian",
+            "Bengali",
+            "Bosnian",
+            "Bulgarian",
+            "Burmese",
+            "Catalan",
+            "Cebuano",
+            "Chinese",
+            "Croatian",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Estonian",
+            "Finnish",
+            "French",
+            "Galician",
+            "Georgian",
+            "German",
+            "Gujarati",
+            "Haitian",
+            "Hausa",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Icelandic",
+            "Igbo",
+            "Indonesian",
+            "Irish",
+            "Italian",
+            "Japanese",
+            "Javanese",
+            "Kannada",
+            "Kazakh",
+            "Kirghiz",
+            "Korean",
+            "Latvian",
+            "Lithuanian",
+            "Macedonian",
+            "Malagasy (Latin)",
+            "Malay (macrolanguage)",
+            "Malayalam",
+            "Maltese",
+            "Marathi",
+            "Modern Greek (1453-)",
+            "Nepali (macrolanguage)",
+            "Norwegian Bokm\u00e5l",
+            "Nyanja",
+            "Panjabi",
+            "Pedi",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Pushto",
+            "Romanian",
+            "Russian",
+            "Serbian",
+            "Shona",
+            "Sindhi",
+            "Sinhala",
+            "Slovak",
+            "Slovenian",
+            "Somali",
+            "Spanish",
+            "Sundanese",
+            "Swahili (macrolanguage)",
+            "Swedish",
+            "Tagalog",
+            "Tamil",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Urdu",
+            "Vietnamese",
+            "Welsh",
+            "Wolof",
+            "Xhosa",
+            "Yoruba",
+            "Zulu"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Tevatron/OmniEmbed-v0.1",
+          "score": 57.94,
+          "active_params": 8387000000,
+          "total_params": 8932000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-04-12",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "zhibinlan/UME-R1-7B",
+          "score": 57.5,
+          "active_params": 7746000000,
+          "total_params": 8291000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-11-10",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "zhibinlan/UME-R1-2B",
+          "score": 57.44,
+          "active_params": 1976000000,
+          "total_params": 2209000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-11-10",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "image",
+            "text",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "encord-team/ebind-audio-vision",
+          "score": 55.84,
+          "active_params": 714000000,
+          "total_params": 764000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-11-19",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "encord-team/ebind-full",
+          "score": 55.84,
+          "active_params": 1739000000,
+          "total_params": 1790000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-11-19",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "encord-team/ebind-points-vision",
+          "score": 55.84,
+          "active_params": 1644000000,
+          "total_params": 1694000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-11-19",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Haon-Chen/e5-omni-7B",
+          "score": 55.68,
+          "active_params": 8387000000,
+          "total_params": 8932000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2026-01-06",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Haon-Chen/e5-omni-3B",
+          "score": 55.67,
+          "active_params": 4392000000,
+          "total_params": 4703000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2026-01-06",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "microsoft/xclip-base-patch16",
+          "score": 55.6,
+          "active_params": 194000000,
+          "total_params": 195000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2022-08-04",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "facebook/pe-av-large",
+          "score": 55.22,
+          "active_params": 2183000000,
+          "total_params": 2235000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-12-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "jinaai/jina-embeddings-v5-omni-small",
+          "score": 55.21,
+          "active_params": 1471000000,
+          "total_params": 1626000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2026-04-01",
+          "languages": [
+            "Afrikaans",
+            "Arabic",
+            "Armenian",
+            "Azerbaijani",
+            "Basque",
+            "Belarusian",
+            "Bengali",
+            "Bulgarian",
+            "Burmese",
+            "Catalan",
+            "Cebuano",
+            "Chinese",
+            "Croatian",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Estonian",
+            "Finnish",
+            "French",
+            "Galician",
+            "Georgian",
+            "German",
+            "Gujarati",
+            "Haitian",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Icelandic",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Javanese",
+            "Kannada",
+            "Kazakh",
+            "Khmer",
+            "Kirghiz",
+            "Korean",
+            "Lao",
+            "Latvian",
+            "Lithuanian",
+            "Macedonian",
+            "Malay (macrolanguage)",
+            "Malayalam",
+            "Marathi",
+            "Modern Greek (1453-)",
+            "Mongolian",
+            "Nepali (macrolanguage)",
+            "Norwegian",
+            "Norwegian Bokm\u00e5l",
+            "Norwegian Nynorsk",
+            "Panjabi",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Quechua (Latin)",
+            "Romanian",
+            "Russian",
+            "Sinhala",
+            "Slovak",
+            "Slovenian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Tagalog",
+            "Tamil",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Urdu",
+            "Vietnamese",
+            "Welsh",
+            "Yoruba"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "nvidia/omni-embed-nemotron-3b",
+          "score": 54.65,
+          "active_params": 4392000000,
+          "total_params": 4703000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-10-01",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "facebook/pe-av-base",
+          "score": 53.8,
+          "active_params": 982000000,
+          "total_params": 1034000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-12-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "facebook/pe-av-small",
+          "score": 53.29,
+          "active_params": 795000000,
+          "total_params": 847000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-12-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "audio",
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "microsoft/xclip-base-patch32",
+          "score": 53.03,
+          "active_params": 196000000,
+          "total_params": 197000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2022-08-04",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "video",
+            "text"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "VLM2Vec/VLM2Vec-V2.0",
+          "score": 52.85,
+          "active_params": 1976000000,
+          "total_params": 2209000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-04-30",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "jinaai/jina-embeddings-v5-omni-nano",
+          "score": 48.91,
+          "active_params": 887000000,
+          "total_params": 986000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2026-04-01",
+          "languages": [
+            "Afrikaans",
+            "Arabic",
+            "Armenian",
+            "Azerbaijani",
+            "Basque",
+            "Belarusian",
+            "Bengali",
+            "Bulgarian",
+            "Burmese",
+            "Catalan",
+            "Cebuano",
+            "Chinese",
+            "Croatian",
+            "Czech",
+            "Danish",
+            "Dutch",
+            "English",
+            "Estonian",
+            "Finnish",
+            "French",
+            "Galician",
+            "Georgian",
+            "German",
+            "Gujarati",
+            "Haitian",
+            "Hebrew",
+            "Hindi",
+            "Hungarian",
+            "Icelandic",
+            "Indonesian",
+            "Italian",
+            "Japanese",
+            "Javanese",
+            "Kannada",
+            "Kazakh",
+            "Khmer",
+            "Kirghiz",
+            "Korean",
+            "Lao",
+            "Latvian",
+            "Lithuanian",
+            "Macedonian",
+            "Malay (macrolanguage)",
+            "Malayalam",
+            "Marathi",
+            "Modern Greek (1453-)",
+            "Mongolian",
+            "Nepali (macrolanguage)",
+            "Norwegian",
+            "Norwegian Bokm\u00e5l",
+            "Norwegian Nynorsk",
+            "Panjabi",
+            "Persian",
+            "Polish",
+            "Portuguese",
+            "Quechua (Latin)",
+            "Romanian",
+            "Russian",
+            "Sinhala",
+            "Slovak",
+            "Slovenian",
+            "Spanish",
+            "Swahili (macrolanguage)",
+            "Tagalog",
+            "Tamil",
+            "Telugu",
+            "Thai",
+            "Turkish",
+            "Ukrainian",
+            "Urdu",
+            "Vietnamese",
+            "Welsh",
+            "Yoruba"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "facebook/vjepa2-vitg-fpc32-384-diving48",
+          "score": 46.2,
+          "active_params": null,
+          "total_params": 1128000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-06-13",
+          "languages": [],
+          "modalities": [
+            "video"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "facebook/vjepa2-vitg-fpc64-256",
+          "score": 45.87,
+          "active_params": null,
+          "total_params": 1035000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-06-11",
+          "languages": [],
+          "modalities": [
+            "video"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "facebook/vjepa2-vitg-fpc64-384",
+          "score": 45.62,
+          "active_params": null,
+          "total_params": 1035000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-06-11",
+          "languages": [],
+          "modalities": [
+            "video"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "facebook/vjepa2-vitg-fpc64-384-ssv2",
+          "score": 45.62,
+          "active_params": null,
+          "total_params": 1128000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-06-13",
+          "languages": [],
+          "modalities": [
+            "video"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "facebook/vjepa2-vitl-fpc64-256",
+          "score": 45.18,
+          "active_params": null,
+          "total_params": 326000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-06-11",
+          "languages": [],
+          "modalities": [
+            "video"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "facebook/vjepa2-vitl-fpc32-256-diving48",
+          "score": 44.76,
+          "active_params": null,
+          "total_params": 375000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-06-13",
+          "languages": [],
+          "modalities": [
+            "video"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "facebook/vjepa2-vitl-fpc16-256-ssv2",
+          "score": 44.63,
+          "active_params": null,
+          "total_params": 375000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-06-13",
+          "languages": [],
+          "modalities": [
+            "video"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "facebook/vjepa2-vith-fpc64-256",
+          "score": 42.51,
+          "active_params": null,
+          "total_params": 654000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-06-11",
+          "languages": [],
+          "modalities": [
+            "video"
+          ],
+          "complete": true,
+          "plottable": false
+        },
+        {
+          "model": "Qwen/Qwen2.5-Omni-7B",
+          "score": 30.67,
+          "active_params": 10187000000,
+          "total_params": 10732000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-03-22",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        },
+        {
+          "model": "Qwen/Qwen2.5-Omni-3B",
+          "score": 30.08,
+          "active_params": 5226000000,
+          "total_params": 5537000000,
+          "n_tasks": 9,
+          "n_benchmark_tasks": 9,
+          "release_date": "2025-04-30",
+          "languages": [
+            "English"
+          ],
+          "modalities": [
+            "text",
+            "image",
+            "audio",
+            "video"
+          ],
+          "complete": true,
+          "plottable": true
+        }
+      ]
+    }
+  },
+  "not_on_frontier": {
+    "MIEB(eng)": {
+      "subject_score": 55.81,
+      "dominated_by": [
+        {
+          "model": "google/siglip-so400m-patch14-384",
+          "score": 61.16,
+          "active_params": 841000000
+        },
+        {
+          "model": "google/siglip-large-patch16-384",
+          "score": 59.93,
+          "active_params": 620000000
+        },
+        {
+          "model": "laion/CLIP-ViT-L-14-DataComp.XL-s13B-b90K",
+          "score": 59.36,
+          "active_params": 390000000
+        },
+        {
+          "model": "google/siglip-base-patch16-512",
+          "score": 58.52,
+          "active_params": 179000000
+        },
+        {
+          "model": "laion/CLIP-ViT-H-14-laion2B-s32B-b79K",
+          "score": 58.41,
+          "active_params": 936000000
+        },
+        {
+          "model": "google/siglip-large-patch16-256",
+          "score": 57.95,
+          "active_params": 619000000
+        },
+        {
+          "model": "google/siglip-base-patch16-384",
+          "score": 57.75,
+          "active_params": 179000000
+        },
+        {
+          "model": "laion/CLIP-ViT-L-14-laion2B-s32B-b82K",
+          "score": 57.16,
+          "active_params": 390000000
+        },
+        {
+          "model": "jinaai/jina-embeddings-v5-omni-nano",
+          "score": 55.83,
+          "active_params": 887000000
+        }
+      ]
+    },
+    "MIEB(lite)": {
+      "subject_score": 56.53,
+      "dominated_by": [
+        {
+          "model": "google/embeddinggemma-2",
+          "score": 63.52,
+          "active_params": 137000000
+        }
+      ]
+    }
+  }
+}
